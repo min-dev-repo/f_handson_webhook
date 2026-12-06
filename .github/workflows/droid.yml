@@ -26,7 +26,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
         with:
-          fetch-depth: 1
+          fetch-depth: 2
       - name: Run Droid Exec
         uses: Factory-AI/droid-action@main
         with:

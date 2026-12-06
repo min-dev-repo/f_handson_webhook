@@ -120,6 +120,7 @@ export function createWebhookHandler(
     }
     inFlight.delete(id);
     completed.set(id, performance.now() + ttlMs);
+    print("test")
     return { status: "processed" };
   };
 }
